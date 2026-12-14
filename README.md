@@ -1,33 +1,84 @@
-# Ex.No.3-Scenario-Based Report Development Utilizing Diverse Prompting Techniques for the the following Prompt Engineering types with examples - Straightforward Prompts - Tabular Format Prompting - Missing Word Prompting - Preceding Question Prompting.
 
-### DATE:                                                                            
-### REGISTER NUMBER : 
-### Aim: To write the prompts for these following prompt types and evaluate that using any one method 1. Straightforward Prompts, 2. Tabular Format Prompting 3.Preceding Question Prompting and 4. Missing Word Prompting
+# Ex.No.3 – Scenario-Based Report Development Utilizing Diverse Prompting Techniques
 
-### Explanation - Any one use case from Unit 5 and generate the report for that with the unit 2 Prompt type
-Procedure:
-1.	Straightforward Prompts:
-    - •	"Define photosynthesis in one sentence."
-    - 	"List three advantages of electric vehicles."
+### Date:
+### Register Number:
 
- 3.	Tabular Format Prompting:
-     •	"Compare and contrast AC and DC current in a table."
-     •	"Provide a table listing five programming languages, their paradigms, and one use case each."
-3. Preceding Question Prompting:
-    •	"Why is climate change a global concern? Explain how greenhouse gases contribute to global warming."
-    •	"How do vaccines work? Describe the process of immunization in simple terms."
-4. Missing Word Prompting:
-   •	"The capital of France is ____."
-  •	"In photosynthesis, plants absorb sunlight to produce ____."
+### Aim:
+To write and understand advanced prompt engineering techniques by designing an AI-powered customer support chatbot using different prompting methods.
 
+### Explanation:
+In this experiment, an AI-powered chatbot is designed to help customers with product troubleshooting, order tracking, and general inquiries. Four prompting techniques are used to generate clear and useful responses.
 
-### Conclusion 
+### Procedure:
 
+### 1. Straightforward Prompts
 
-Result: The various types of Prompts are executed successfully with generated the report.
+**Prompt:**
 
+"Act as a customer support chatbot. Help customers with product troubleshooting, order tracking, and general inquiries. Give simple and friendly answers."
 
+**Output:**
 
+Welcome to Customer Support!
 
-# Result: Thus the Prompts were exected succcessfully.
+I can help you with:
+- Product troubleshooting
+- Order tracking
+- General questions
 
+Please tell me your issue, and I will help you.
+
+### 2. Tabular Format Prompting
+
+**Prompt:**
+
+"Create a table showing common customer issues, their possible solutions, and the chatbot's response."
+
+**Output:**
+
+| Customer Issue | Solution | Chatbot Response |
+|---|---|---|
+| Product not working | Check the power connection | Please check whether your product is properly connected. |
+| Order delayed | Check order status | Your order may be delayed. Please check its tracking status. |
+| Payment failed | Verify payment details | Please verify your payment details and try again. |
+| Product information | Provide product details | Please tell me the product name to help you. |
+
+### 3. Preceding Question Prompting
+
+**Prompt:**
+
+"What are the common problems customers face after purchasing a product? Based on these problems, how can an AI chatbot help customers with troubleshooting, order tracking, and general inquiries?"
+
+**Output:**
+
+Customers commonly face problems such as delayed deliveries, payment failures, and product malfunctions.
+
+An AI chatbot can help by:
+1. Providing basic troubleshooting steps.
+2. Checking order tracking information.
+3. Answering frequently asked questions.
+4. Providing clear instructions.
+5. Guiding customers to human support when necessary.
+
+### 4. Missing Word Prompting
+
+**Prompt:**
+
+"Complete the following sentences related to customer support:
+
+1. Customers can check their order using the ______ number.
+2. A chatbot helps customers solve product ______.
+3. Customers can contact support for payment-related ______."
+
+**Output:**
+
+1. Tracking
+2. Troubleshooting
+3. Issues
+
+### Conclusion:
+Different prompting techniques help generate useful responses for an AI-powered customer support chatbot. Straightforward prompting provides direct answers, tabular prompting organizes information, preceding question prompting provides context, and missing word prompting completes incomplete information. These techniques improve the clarity and usefulness of chatbot responses.
+
+### Result:
+Thus, the different prompting techniques were executed successfully, and the customer support chatbot report was generated.
