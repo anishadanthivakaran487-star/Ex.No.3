@@ -1,8 +1,8 @@
 
 # Ex.No.3 – Scenario-Based Report Development Utilizing Diverse Prompting Techniques
 
-### Date:
-### Register Number:
+### Date: 14.12.2026
+### Register Number: 212225230017
 
 ### Aim:
 To write and understand advanced prompt engineering techniques by designing an AI-powered customer support chatbot using different prompting methods.
